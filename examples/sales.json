@@ -1,0 +1,5 @@
+[
+  {"product": "Coffee", "quantity": 2, "unit_price": 3.50},
+  {"product": "Tea", "quantity": 3, "unit_price": 2.00},
+  {"product": "Coffee", "quantity": 1, "unit_price": 3.50}
+]
